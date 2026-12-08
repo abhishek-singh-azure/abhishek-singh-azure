@@ -9,19 +9,12 @@ I design, develop, and automate resilient, secure, and scalable enterprise integ
 ### Technical Stack & Capabilities
 
 | Domain | Technologies & Patterns |
-
 | :--- | :--- |
-
 | **Integration & Serverless** | Azure Logic Apps (Standard & Consumption), Azure Functions (C# / .NET 8, Python), Azure Service Bus, Azure Event Grid |
-
 | **AI & Agentic Integration** | Logic Apps Agentic Workflows (Agent Loop), Microsoft Foundry / Azure OpenAI, APIM AI Gateway, MCP Tools, Python AI Guardrails |
-
 | **APIs & Transformations** | Azure API Management (APIM), REST, SOAP-to-REST, OData, JSON, XML, XSLT, Liquid Maps |
-
 | **Enterprise & Data Integration** | Azure Data Factory (ADF), Azure Blob Storage, Azure SQL, Dynamics 365 F&O, Dataverse, SFTP / Batch Processing |
-
 | **Security & Cloud Infrastructure** | Microsoft Entra ID (OAuth 2.0 / OIDC), Managed Identities, Azure Key Vault, VNet / Private Endpoints, Bicep (IaC) |
-
 | **DevOps & Observability** | Azure DevOps CI/CD (YAML), GitHub Actions, Application Insights, Log Analytics (KQL), Automated & Load Testing |
 
 ---
@@ -41,15 +34,10 @@ I design, develop, and automate resilient, secure, and scalable enterprise integ
 ### Featured Portfolio Repositories
 
 | Repository | Focus Area | Key Technologies |
-
 | :--- | :--- | :--- |
-
 | **[azure-integration-architecture-playbook](https://github.com/abhishek-singh-azure/azure-integration-architecture-playbook)** | Reference architectures, ADRs, PR review checklists & KQL monitoring | Mermaid, KQL, Security & Governance |
-
 | **[azure-enterprise-integration-platform](https://github.com/abhishek-singh-azure/azure-enterprise-integration-platform)** | End-to-end event-driven API & serverless integration with CI/CD | Logic Apps Standard, APIM, Service Bus, C# .NET 8, Bicep, Azure DevOps |
-
 | **[azure-adf-blob-sql-data-pipeline](https://github.com/abhishek-singh-azure/azure-adf-blob-sql-data-pipeline)** | Automated batch ingestion & upsert pipeline from Blob Storage to SQL | Azure Data Factory, Blob Storage, Event Grid, Azure SQL |
-
 | **[azure-ai-agentic-integration](https://github.com/abhishek-singh-azure/azure-ai-agentic-integration)** | Autonomous Service Bus DLQ triage agent & governed LLM gateway | Logic Apps Agent Loop, APIM AI Gateway, Foundry, Python |
 
 ---
